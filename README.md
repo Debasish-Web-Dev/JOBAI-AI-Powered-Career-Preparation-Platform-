@@ -1,6 +1,6 @@
-# 🎓 SENSAI – AI-Powered Career Preparation Platform
+# 🎓 JOBAI – AI-Powered Career Preparation Platform
 
-SENSAI is a full-stack AI-driven career preparation platform that helps students and professionals build resumes, explore job listings, and get AI-powered career guidance.
+JOBAI is a full-stack AI-driven career preparation platform that helps students and professionals build resumes, explore job listings, and get AI-powered career guidance.
 The platform integrates Gemini AI to provide career recommendations based on user profiles and industry trends.
 
 ---
@@ -35,7 +35,7 @@ The platform integrates Gemini AI to provide career recommendations based on use
 
 ## 📂 Project Structure
 ```
-SENSAI---AI-Powered-Career-Preparation-Platform/
+JOBAI---AI-Powered-Career-Preparation-Platform/
 │── frontend/
 │   ├── public/
 │   │   └── index.html          # Main entry point
